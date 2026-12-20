@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" role="img" aria-label="Simulink">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <rect x="40" y="70" width="58" height="50" rx="8" fill="none" stroke="#E16737" stroke-width="12"/>
+  <rect x="158" y="70" width="58" height="50" rx="8" fill="none" stroke="#0E8FD8" stroke-width="12"/>
+  <path d="M98 95 H146" stroke="#ffffff" stroke-width="10"/>
+  <path d="M138 82 L156 95 L138 108 Z" fill="#ffffff"/>
+  <path d="M187 120 V150 H69 V120" fill="none" stroke="#9aa4b2" stroke-width="8"/>
+  <text x="128" y="212" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="40" fill="#ffffff">simulink</text>
+</svg>

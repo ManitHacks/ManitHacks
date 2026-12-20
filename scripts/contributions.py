@@ -13,7 +13,7 @@ import urllib.request
 USER, OUT = sys.argv[1], sys.argv[2]
 
 BG, BORDER, TEXT, MUTED = "#0d1117", "#30363d", "#e6edf3", "#7d8590"
-LEVELS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+LEVELS = ["#161b22", "#0c2d6b", "#1158c7", "#388bfd", "#79c0ff"]
 CELL, GAP = 11, 3
 STEP = CELL + GAP
 LEFT, TOP = 40, 58

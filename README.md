@@ -29,8 +29,11 @@ Outside the car, I experiment with speech ML in PyTorch, and there is almost alw
 
 I contribute to the autonomous vehicle program built by **[IIT Roorkee Motorsports x Data Science Group](https://github.com/DSGxRMS)**. My work focuses on the control and planning end of the stack: taking the planned path and making the car follow it fast and stable. Most of this work lives in the **[DSGxRMS organization](https://github.com/DSGxRMS)** rather than in repositories under my personal account.
 
-<a href="https://autonomousdsgxrms.framer.website/">
-  <img src="https://img.shields.io/badge/Visit%20Team%20Website-2563EB?style=for-the-badge&logo=framer&logoColor=white" alt="Visit the DSG x RMS autonomous team website" />
+<a href="https://motorsports.iitr.ac.in">
+  <img src="https://img.shields.io/badge/IIT%20Roorkee%20Motorsports-2563EB?style=for-the-badge&logoColor=white" alt="IIT Roorkee Motorsports website" />
+</a>
+<a href="https://dsgiitr.in">
+  <img src="https://img.shields.io/badge/Data%20Science%20Group-1D4ED8?style=for-the-badge&logoColor=white" alt="Data Science Group, IIT Roorkee website" />
 </a>
 <a href="https://github.com/DSGxRMS">
   <img src="https://img.shields.io/badge/View%20GitHub%20Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the DSG x RMS GitHub organization" />
@@ -40,9 +43,13 @@ I contribute to the autonomous vehicle program built by **[IIT Roorkee Motorspor
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,bash,ros,pytorch,linux,git,github,vscode&theme=dark" alt="Python, Bash, ROS, PyTorch, Linux, Git, GitHub, VS Code" />
-<img src="assets/eufs.svg" width="48" height="48" alt="EUFS Sim" />
-<img src="assets/gazebo.svg" width="48" height="48" alt="Gazebo" />
+<img src="https://skillicons.dev/icons?i=python,matlab,bash,ros,pytorch,linux,git,github,vscode&theme=dark" height="44" alt="Python, MATLAB, Bash, ROS, PyTorch, Linux, Git, GitHub, VS Code" />
+<img src="assets/simulink.svg" width="44" height="44" alt="Simulink" />
+<img src="assets/eufs.svg" width="44" height="44" alt="EUFS Sim" />
+<img src="assets/gazebo.svg" width="44" height="44" alt="Gazebo" />
+<img src="assets/solidworks.svg" width="44" height="44" alt="SolidWorks" />
+<img src="assets/comsol.svg" width="44" height="44" alt="COMSOL" />
+<img src="assets/openfoam.svg" width="44" height="44" alt="OpenFOAM" />
 
 </div>
 
