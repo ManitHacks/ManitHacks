@@ -29,28 +29,22 @@ Outside the car, I experiment with speech ML in PyTorch, and there is almost alw
 
 I contribute to the autonomous vehicle program built by **[IIT Roorkee Motorsports x Data Science Group](https://github.com/DSGxRMS)**. My work focuses on the control and planning end of the stack: taking the planned path and making the car follow it fast and stable. Most of this work lives in the **[DSGxRMS organization](https://github.com/DSGxRMS)** rather than in repositories under my personal account.
 
-<a href="https://motorsports.iitr.ac.in">
-  <img src="assets/rms-badge.svg" alt="IIT Roorkee Motorsports website" />
-</a>
-<a href="https://dsgiitr.in">
-  <img src="assets/dsg-badge.svg" alt="Data Science Group, IIT Roorkee website" />
-</a>
-<a href="https://github.com/DSGxRMS">
-  <img src="https://img.shields.io/badge/View%20GitHub%20Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the DSG x RMS GitHub organization" />
-</a>
+<a href="https://motorsports.iitr.ac.in"><img src="assets/rms-badge.svg" alt="IIT Roorkee Motorsports website" /></a>
+<a href="https://dsgiitr.in"><img src="assets/dsg-badge.svg" alt="Data Science Group, IIT Roorkee website" /></a>
+<a href="https://github.com/DSGxRMS"><img src="https://img.shields.io/badge/View%20GitHub%20Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the DSG x RMS GitHub organization" /></a>
 
 ## Languages & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,bash,ros,pytorch,linux,git,github,vscode&theme=dark" height="44" alt="Python, Bash, ROS, PyTorch, Linux, Git, GitHub, VS Code" />
-<img src="assets/matlab.png" width="44" height="44" alt="MATLAB" />
-<img src="assets/simulink.svg" width="44" height="44" alt="Simulink" />
-<img src="assets/eufs.svg" width="44" height="44" alt="EUFS Sim" />
-<img src="assets/gazebo.svg" width="44" height="44" alt="Gazebo" />
-<img src="assets/solidworks.png" width="44" height="44" alt="SolidWorks" />
-<img src="assets/comsol.png" width="44" height="44" alt="COMSOL" />
-<img src="assets/openfoam.png" width="44" height="44" alt="OpenFOAM" />
+<img src="https://skillicons.dev/icons?i=python,bash,ros,pytorch,linux,git,github,vscode&theme=dark" height="36" alt="Python, Bash, ROS, PyTorch, Linux, Git, GitHub, VS Code" />
+<img src="assets/matlab.png" width="36" height="36" alt="MATLAB" />
+<img src="assets/simulink.svg" width="36" height="36" alt="Simulink" />
+<img src="assets/eufs.svg" width="36" height="36" alt="EUFS Sim" />
+<img src="assets/gazebo.svg" width="36" height="36" alt="Gazebo" />
+<img src="assets/solidworks.png" width="36" height="36" alt="SolidWorks" />
+<img src="assets/comsol.png" width="36" height="36" alt="COMSOL" />
+<img src="assets/openfoam.png" width="36" height="36" alt="OpenFOAM" />
 
 </div>
 
