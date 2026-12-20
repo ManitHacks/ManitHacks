@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" role="img" aria-label="OpenFOAM">
-  <rect width="256" height="256" rx="60" fill="#242938"/>
-  <path d="M84 100 H172 L128 160 Z" fill="none" stroke="#2D8BCD" stroke-width="12" stroke-linejoin="round"/>
-  <text x="128" y="78" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="40" fill="#ffffff">Open</text>
-  <text x="128" y="222" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="56" fill="#2D8BCD" letter-spacing="2">FOAM</text>
-</svg>

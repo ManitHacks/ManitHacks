@@ -43,13 +43,14 @@ I contribute to the autonomous vehicle program built by **[IIT Roorkee Motorspor
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,matlab,bash,ros,pytorch,linux,git,github,vscode&theme=dark" height="44" alt="Python, MATLAB, Bash, ROS, PyTorch, Linux, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=python,bash,ros,pytorch,linux,git,github,vscode&theme=dark" height="44" alt="Python, Bash, ROS, PyTorch, Linux, Git, GitHub, VS Code" />
+<img src="assets/matlab.png" width="44" height="44" alt="MATLAB" />
 <img src="assets/simulink.svg" width="44" height="44" alt="Simulink" />
 <img src="assets/eufs.svg" width="44" height="44" alt="EUFS Sim" />
 <img src="assets/gazebo.svg" width="44" height="44" alt="Gazebo" />
 <img src="assets/solidworks.svg" width="44" height="44" alt="SolidWorks" />
-<img src="assets/comsol.svg" width="44" height="44" alt="COMSOL" />
-<img src="assets/openfoam.svg" width="44" height="44" alt="OpenFOAM" />
+<img src="assets/comsol.png" width="44" height="44" alt="COMSOL" />
+<img src="assets/openfoam.png" width="44" height="44" alt="OpenFOAM" />
 
 </div>
 
