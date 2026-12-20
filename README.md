@@ -55,7 +55,7 @@ I contribute to the autonomous vehicle program built by **[IIT Roorkee Motorspor
 <br />
 <br />
 
-<img src="https://ghchart.rshah.org/ManitHacks" width="100%" alt="ManitHacks' GitHub contribution history" />
+<img src="assets/contributions.svg" width="100%" alt="ManitHacks' GitHub contribution history" />
 
 </div>
 
