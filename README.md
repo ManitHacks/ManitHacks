@@ -48,7 +48,7 @@ I contribute to the autonomous vehicle program built by **[IIT Roorkee Motorspor
 <img src="assets/simulink.svg" width="44" height="44" alt="Simulink" />
 <img src="assets/eufs.svg" width="44" height="44" alt="EUFS Sim" />
 <img src="assets/gazebo.svg" width="44" height="44" alt="Gazebo" />
-<img src="assets/solidworks.svg" width="44" height="44" alt="SolidWorks" />
+<img src="assets/solidworks.png" width="44" height="44" alt="SolidWorks" />
 <img src="assets/comsol.png" width="44" height="44" alt="COMSOL" />
 <img src="assets/openfoam.png" width="44" height="44" alt="OpenFOAM" />
 
