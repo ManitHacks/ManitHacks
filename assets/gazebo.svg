@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" role="img" aria-label="Gazebo">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <path d="M128 40 L200 82 L200 132 L128 174 L56 132 L56 82 Z" fill="none" stroke="#F58113" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M56 82 L128 124 L200 82 M128 124 L128 174" fill="none" stroke="#F58113" stroke-width="14" stroke-linejoin="round"/>
+  <text x="128" y="222" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="38" fill="#ffffff" letter-spacing="1">gazebo</text>
+</svg>

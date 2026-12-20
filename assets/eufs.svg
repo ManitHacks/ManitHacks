@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" role="img" aria-label="EUFS Sim">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <text x="128" y="122" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="74" fill="#ffffff" letter-spacing="2">EUFS</text>
+  <rect x="58" y="146" width="140" height="6" rx="3" fill="#2563EB"/>
+  <text x="128" y="205" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="44" fill="#60A5FA" letter-spacing="10">SIM</text>
+</svg>
