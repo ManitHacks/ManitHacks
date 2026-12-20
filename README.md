@@ -62,3 +62,5 @@ I contribute to the autonomous vehicle program built by **[IIT Roorkee Motorspor
 <div align="center">
   <sub><strong>Music. Code. Sleep. And somewhere in between, the car learns to drive itself.</strong></sub>
 </div>
+
+<!-- Profile README for ManitHacks -->
