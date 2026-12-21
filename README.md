@@ -26,6 +26,8 @@ Beyond autonomy, I explore multimodal and affective computing: building models i
 
 I contribute to the autonomous vehicle program built by **[IIT Roorkee Motorsports x Data Science Group](https://github.com/DSGxRMS)**. My work focuses on the control and planning end of the stack: taking the planned path and making the car follow it fast and stable. Most of this work lives in the **[DSGxRMS organization](https://github.com/DSGxRMS)** rather than in repositories under my personal account.
 
+<img src="assets/drive3d.webp" width="100%" alt="3D chase-cam view of a driverless Formula Student car: LiDAR scanning the cone track, a live cone map being built, and the planned path with pure-pursuit lookahead" />
+
 <a href="https://motorsports.iitr.ac.in"><img src="assets/rms-badge.svg" alt="IIT Roorkee Motorsports website" /></a>
 <a href="https://dsgiitr.in"><img src="assets/dsg-badge.svg" alt="Data Science Group, IIT Roorkee website" /></a>
 <a href="https://github.com/DSGxRMS"><img src="https://img.shields.io/badge/View%20GitHub%20Organization-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the DSG x RMS GitHub organization" /></a>
