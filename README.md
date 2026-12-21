@@ -20,7 +20,7 @@ I'm an Autonomous Engineer at **[IIT Roorkee Motorsports x Data Science Group](h
 
 My work sits at the intersection of control theory, vehicle dynamics and software. I design and tune tracking controllers, plan reference paths and speed profiles, and develop them as ROS 2 nodes that I test in simulation before they run in closed loop on the car. I'm most drawn to **robotics and automation**, and I'm currently going deeper into model predictive control, trajectory optimisation and state estimation.
 
-Outside the car, I experiment with speech ML in PyTorch, and there is almost always music playing while I code.
+Beyond autonomy, I explore **multimodal** and **affective computing**: building models in PyTorch that read emotion from voice, text and expression, with the goal of giving machines a bit of emotional intelligence. And whatever I'm building, there's usually music playing in the background.
 
 ## DSG x RMS
 
