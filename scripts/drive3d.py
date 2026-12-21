@@ -658,14 +658,6 @@ def hud(im, k, v, steer, Ld, npts, nmapped):
         d.ellipse([16, 17, 24, 25], fill=(239, 68, 68, 255))
     d.text((30, 14), "DSG x RMS  //  DRIVERLESS", font=F_BD, fill=WHITE)
     d.text((16, 34), f"/lidar/points  10 Hz  {npts:,} pts", font=F_SM, fill=MUTED)
-    # bottom-left telemetry
-    x0, y0 = 14, H - 88
-    d.rounded_rectangle([x0, y0, x0 + 236, y0 + 74], radius=7, fill=(8, 12, 20, 190), outline=(48, 54, 61, 255))
-    rows = [("SPEED", f"{v * 3.6:5.1f} km/h"), ("STEER", f"{math.degrees(steer):+5.1f} deg"),
-            ("CTRL", f"pure pursuit  Ld {Ld:.1f} m"), ("PLAN", "cone midline")]
-    for i, (a, b) in enumerate(rows):
-        d.text((x0 + 10, y0 + 7 + i * 16), a, font=F_SM, fill=MUTED)
-        d.text((x0 + 62, y0 + 7 + i * 16), b, font=F_SM, fill=CYAN if i < 2 else WHITE)
     d.text((MM_X0 + 10, MM_Y0 + 8), "LIVE MAP", font=F_BD, fill=WHITE)
     tag = f"{nmapped}/{len(cones)} cones"
     d.text((MM_X0 + MM_W - 10 - F_SM.getlength(tag), MM_Y0 + 9), tag, font=F_SM, fill=MUTED)
@@ -690,7 +682,5 @@ else:
         if k % 25 == 0:
             print("frame", k, flush=True)
     frames[0].save(f"{OUT}.webp", save_all=True, append_images=frames[1:], duration=FRAME_MS, loop=0, quality=82, method=5)
-    pal = [f.quantize(colors=255, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE) for f in frames]
-    pal[0].save(f"{OUT}.gif", save_all=True, append_images=pal[1:], duration=FRAME_MS, loop=0, optimize=True, disposal=1)
     frames[40].save(f"{OUT}_poster.png")
     print("done")
